@@ -1,1 +1,92 @@
+<div align="center">
+
+<img src="icon.svg" width="96" alt="GymLab">
+
 # GymLab
+
+**Träna strukturerat. Följ din utveckling. Bli starkare.**
+
+En personlig träningsplattform för mobil, surfplatta och dator.
+
+[![Öppna GymLab](https://img.shields.io/badge/ÖPPNA_GYMLAB-C6FC76?style=for-the-badge&logoColor=101319)](https://gymlab.zagonxx.workers.dev/)
+
+![Membership](https://img.shields.io/badge/Medlemskap-Inbjudan-303945)
+![Languages](https://img.shields.io/badge/Språk-SV%20%2F%20EN-303945)
+![Platform](https://img.shields.io/badge/Plattform-PWA-303945)
+
+[Upplevelsen](#upplevelsen) · [Funktioner](#funktioner) · [Medlemskap](#medlemskap) · [Kvalitet](#kvalitet-och-integritet)
+
+</div>
+
+---
+
+## Upplevelsen
+
+GymLab samlar planering, träningslogg och utveckling i en sammanhängande tjänst. Från dagens första uppvärmningsset till nästa personbästa — med fokus på enkel registrering, tydlig återkoppling och långsiktig progression.
+
+| 167 övningar | 1–7 träningsdagar | 2 språk |
+| :---: | :---: | :---: |
+| Illustrerade övningsguider | Anpassade träningsprogram | Svenska och engelska |
+
+## Funktioner
+
+### Planera
+- Personliga träningsprogram utifrån mål, passlängd och muskelprioritering.
+- Passbank för egna återanvändbara träningspass.
+- Valfri smart uppvärmning och förberedande set.
+
+### Träna
+- Registrering av vikt, repetitioner, RIR och olika settyper.
+- Vilotimer, övningsbyten och anpassning av pågående pass.
+- Pausa och återuppta pass mellan enheter.
+- Sammanfattning efter avslutat pass och återkoppling om nya viktrekord.
+
+### Utvecklas
+- Viktförslag baserade på tidigare prestationer.
+- Interaktiva grafer för träningsvolym, frekvens och styrkeutveckling.
+- Muskelkarta, muskelbalans och uppskattad återhämtning.
+- Historik, kroppsvikt och kroppsmått.
+
+### Träna på dina villkor
+- Illustrerat övningsbibliotek med utrustnings- och muskelfilter.
+- Anpassningsbar layout för stående och liggande skärmar.
+- Installation på hemskärmen där plattformen stöder det.
+- Kontobunden molnsynkronisering.
+
+> Träningsförslag, uppskattad maxstyrka och återhämtning är vägledande uppskattningar, inte medicinska bedömningar.
+
+## Medlemskap
+
+GymLab är en självständigt utvecklad tjänst under aktiv utveckling. Registrering sker för närvarande endast via inbjudan.
+
+1. Öppna [GymLab](https://gymlab.zagonxx.workers.dev/).
+2. Skapa ett konto med en giltig inbjudningskod.
+3. Anpassa din profil och börja träna.
+
+Registrering kräver en giltig inbjudan. Internetanslutning krävs.
+
+## Kvalitet och integritet
+
+GymLab utvecklas med fokus på mobil användbarhet, tillförlitlig lagring och tydliga behörighetsgränser. Automatiserade kontroller omfattar bland annat träningsflöden, webbläsarkompatibilitet och åtkomstregler.
+
+Personliga träningsuppgifter är knutna till användarens konto. Rapportera säkerhetsproblem privat till projektägaren och publicera aldrig lösenord, personuppgifter eller inbjudningskoder i offentliga ärenden.
+
+## Utveckling och feedback
+
+Detta publika repository presenterar GymLab. Applikationens källkod underhålls separat i ett privat repository.
+
+Fokus framåt ligger på en snabbare träningsupplevelse, fördjupad muskelanalys, smartare progression och kvalitetssäkring inför bredare användning.
+
+[Lämna feedback](https://github.com/ZaGOnXx/GymLab/issues)
+
+---
+
+<div align="center">
+
+**GYMLAB — BUILT FOR PROGRESS.**
+
+Utvecklas och drivs av [ZaGOn](https://github.com/ZaGOnXx).
+
+[Öppna GymLab](https://gymlab.zagonxx.workers.dev/)
+
+</div>
