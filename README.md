@@ -10,7 +10,7 @@ En personlig träningsplattform för mobil, surfplatta och dator.
 
 [![Öppna GymLab](https://img.shields.io/badge/ÖPPNA_GYMLAB-C6FC76?style=for-the-badge&logoColor=101319)](https://gymlab.zagonxx.workers.dev/)
 
-![Version](https://img.shields.io/badge/Version-1.0.109-C6FC76)
+![Version](https://img.shields.io/badge/Version-1.0.115-C6FC76)
 ![Membership](https://img.shields.io/badge/Medlemskap-Inbjudan-303945)
 ![Languages](https://img.shields.io/badge/Språk-SV%20%2F%20EN-303945)
 ![Platform](https://img.shields.io/badge/Plattform-PWA-303945)
@@ -47,7 +47,10 @@ GymLab samlar planering, träningslogg och utveckling i en sammanhängande tjän
 - Viktförslag baserade på tidigare prestationer.
 - Interaktiva grafer för träningsvolym, frekvens och styrkeutveckling.
 - Muskelkarta, muskelbalans och uppskattad återhämtning.
-- Historik, kroppsvikt och kroppsmått.
+- Kompakt träningshistorik med månadsgrupper, datumfilter och sammanfattande statistik.
+- Markering av flera träningspass för CSV-export eller bekräftad borttagning.
+- Registrering, redigering och borttagning av kroppsvikt och kroppsmått.
+- Förklaringar av träningsbegrepp och statistik direkt i appen, på svenska och engelska.
 
 ### Träna på dina villkor
 - Illustrerat övningsbibliotek med utrustnings- och muskelfilter.
