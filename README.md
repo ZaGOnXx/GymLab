@@ -10,7 +10,7 @@ En personlig träningsplattform för mobil, surfplatta och dator.
 
 [![Öppna GymLab](https://img.shields.io/badge/ÖPPNA_GYMLAB-C6FC76?style=for-the-badge&logoColor=101319)](https://gymlab.zagonxx.workers.dev/)
 
-![Version](https://img.shields.io/badge/Version-1.0.123-C6FC76)
+![Version](https://img.shields.io/badge/Version-1.0.125-C6FC76)
 ![Membership](https://img.shields.io/badge/Medlemskap-Inbjudan-303945)
 ![Languages](https://img.shields.io/badge/Språk-SV%20%2F%20EN-303945)
 ![Platform](https://img.shields.io/badge/Plattform-PWA-303945)
@@ -36,7 +36,7 @@ GymLab samlar planering, träningslogg och utveckling i en sammanhängande tjän
 - Passbank för egna återanvändbara träningspass.
 - Valfri smart uppvärmning med egna rutiner och separat inställning för uppvärmningsset.
 - Publicering av träningspass och scheman för andra medlemmar.
-- Veckoschema där matchande pass från passbanken räknas av, genomförda pass flyttas ned och planerade pass kan hoppas över med möjlighet att ångra.
+- Veckoschema där matchande genomförda pass från passbanken kan kopplas till nästa planerade pass, även från historiken. Genomförda pass flyttas ned och planerade pass kan hoppas över med möjlighet att ångra.
 
 ### Träna
 - Registrering av vikt, repetitioner, RIR och olika settyper.
