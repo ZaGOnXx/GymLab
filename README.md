@@ -10,7 +10,7 @@ En personlig träningsplattform för mobil, surfplatta och dator.
 
 [![Öppna GymLab](https://img.shields.io/badge/ÖPPNA_GYMLAB-C6FC76?style=for-the-badge&logoColor=101319)](https://gymlab.zagonxx.workers.dev/)
 
-![Version](https://img.shields.io/badge/Version-1.0.125-C6FC76)
+![Version](https://img.shields.io/badge/Version-1.0.131-C6FC76)
 ![Membership](https://img.shields.io/badge/Medlemskap-Inbjudan-303945)
 ![Languages](https://img.shields.io/badge/Språk-SV%20%2F%20EN-303945)
 ![Platform](https://img.shields.io/badge/Plattform-PWA-303945)
@@ -40,13 +40,13 @@ GymLab samlar planering, träningslogg och utveckling i en sammanhängande tjän
 
 ### Träna
 - Registrering av vikt, repetitioner, RIR och olika settyper.
-- Vilotimer, övningsbyten och möjlighet att hoppa över övningar under pågående pass.
+- Centrerad vilotimer, stabilare layout vid automatisk sparning, övningsbyten och möjlighet att hoppa över övningar under pågående pass.
 - Pausa och återuppta pass mellan enheter.
 - Sammanfattning efter avslutat pass och återkoppling om nya viktrekord.
 
 ### Utvecklas
 - Viktförslag baserade på tidigare prestationer.
-- Interaktiva grafer för träningsvolym, frekvens och styrkeutveckling.
+- Interaktiva grafer för träningsvolym, frekvens och styrkeutveckling. Styrkegrafer visar bakomliggande registrerade set och länkar till träningspass; vald graf behålls vid byte av datumintervall.
 - Muskelkarta, muskelbalans och uppskattad återhämtning.
 - Kompakt träningshistorik med månadsgrupper, datumfilter, sammanfattande statistik och konsekvent beräkning av träningsvolym och passlängd.
 - Markering av flera träningspass för CSV-export eller bekräftad borttagning.
