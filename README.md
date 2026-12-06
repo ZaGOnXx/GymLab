@@ -10,7 +10,7 @@ En personlig träningsplattform för mobil, surfplatta och dator.
 
 [![Öppna GymLab](https://img.shields.io/badge/ÖPPNA_GYMLAB-C6FC76?style=for-the-badge&logoColor=101319)](https://gymlab.zagonxx.workers.dev/)
 
-![Version](https://img.shields.io/badge/Version-1.0.131-C6FC76)
+![Version](https://img.shields.io/badge/Version-1.0.135-C6FC76)
 ![Membership](https://img.shields.io/badge/Medlemskap-Inbjudan-303945)
 ![Languages](https://img.shields.io/badge/Språk-SV%20%2F%20EN-303945)
 ![Platform](https://img.shields.io/badge/Plattform-PWA-303945)
@@ -49,13 +49,14 @@ GymLab samlar planering, träningslogg och utveckling i en sammanhängande tjän
 - Interaktiva grafer för träningsvolym, frekvens och styrkeutveckling. Styrkegrafer visar bakomliggande registrerade set och länkar till träningspass; vald graf behålls vid byte av datumintervall.
 - Muskelkarta, muskelbalans och uppskattad återhämtning.
 - Kompakt träningshistorik med månadsgrupper, datumfilter, sammanfattande statistik och konsekvent beräkning av träningsvolym och passlängd.
+- Historik med passdetaljer i datorlayouten och bibehållen markering av pass när fönsterstorleken ändras.
 - Markering av flera träningspass för CSV-export eller bekräftad borttagning.
 - Registrering, redigering och borttagning av kroppsvikt och kroppsmått.
 - Förklaringar av träningsbegrepp och statistik direkt i appen, på svenska och engelska.
 
 ### Träna på dina villkor
 - Illustrerat övningsbibliotek med utrustnings- och muskelfilter.
-- Anpassningsbar layout för stående och liggande skärmar.
+- Anpassningsbar layout för mobil och surfplatta samt en särskild arbetsyta för större datorskärmar.
 - Installation på hemskärmen där plattformen stöder det.
 - Kontobunden molnsynkronisering.
 - Samlade konto- och träningsinställningar med separata undersidor.
